@@ -140,3 +140,7 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
   - [Documentação Oficial do PyTorch](https://pytorch.org/docs/stable/index.html)
   - [Documentação Oficial do timm](https://www.google.com/search?q=https://rwightman.github.io/pytorch-image-models/README/)
   - [Dataset CEDAR](https://www.kaggle.com/datasets/shreelakshmigp/cedardataset)
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
